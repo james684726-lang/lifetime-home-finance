@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import LegalPage from "@/components/LegalPage";
+import { SITE } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Terms of Service",
   description: "Terms governing use of the Lifetime Home Finance website and any inquiry or mortgage application submitted through it.",
-  alternates: { canonical: "/terms" },
+  alternates: { canonical: `${SITE.url}/terms` },
 };
 
 export default function TermsPage() {

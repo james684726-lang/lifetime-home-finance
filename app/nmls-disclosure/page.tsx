@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import LegalPage from "@/components/LegalPage";
+import { SITE } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "NMLS Disclosure",
   description: "NMLS licensing and disclosure information for Salem Aljawad, NMLS #1844772, and Lifetime Home Finance.",
-  alternates: { canonical: "/nmls-disclosure" },
+  alternates: { canonical: `${SITE.url}/nmls-disclosure` },
 };
 
 export default function NmlsDisclosurePage() {

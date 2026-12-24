@@ -10,9 +10,9 @@ import Testimonials from "@/components/Testimonials";
 import Faq from "@/components/Faq";
 import Contact from "@/components/Contact";
 import ClosingCta from "@/components/ClosingCta";
-import { FAQS, SITE } from "@/lib/content";
+import { FAQS, LIVE_URL, SITE } from "@/lib/content";
 
-export const metadata: Metadata = { alternates: { canonical: "/" } };
+export const metadata: Metadata = { alternates: { canonical: SITE.url } };
 
 const structuredData = [
   {
@@ -22,7 +22,7 @@ const structuredData = [
     url: SITE.url,
     telephone: "+1-949-777-5444",
     email: SITE.email,
-    image: `${SITE.url}/images/hero-coastal.png`,
+    image: `${LIVE_URL}/images/hero-coastal.png`,
     address: { "@type": "PostalAddress", addressLocality: "Laguna Niguel", addressRegion: "CA", addressCountry: "US" },
     areaServed: { "@type": "Country", name: "United States" },
     employee: {

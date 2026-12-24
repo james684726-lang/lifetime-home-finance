@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import Icon from "@/components/Icon";
-import { NAV, SITE, TOP_NAV } from "@/lib/content";
+import { NAV, SITE } from "@/lib/content";
 
 const external = { target: "_blank", rel: "noopener noreferrer" };
 
@@ -47,7 +47,7 @@ export default function Header() {
           <span className="h-license"><Icon name="shield" />NMLS #{SITE.nmls} · Licensed in all 50 states</span>
           <div className="h-topbar-right">
             <a href={SITE.phoneHref}><Icon name="phone" />{SITE.phone}</a>
-            <a href={SITE.calendlyUrl} {...external}><Icon name="cal" />Book a Call</a>
+            <a href={SITE.emailHref}><Icon name="mail" />{SITE.email}</a>
           </div>
         </div>
       </div>
@@ -57,10 +57,10 @@ export default function Header() {
             <Image src="/images/logo.png" alt="" width={500} height={500} sizes="96px" loading="eager" />
           </Link>
           <nav className="h-nav" aria-label="Main">
-            {TOP_NAV.map((n) => <Link key={n.id} href={`/#${n.id}`}>{n.label}</Link>)}
+            {NAV.map((n) => <Link key={n.id} href={`/#${n.id}`}>{n.label}</Link>)}
           </nav>
           <div className="h-actions">
-            <a className="h-phone" href={SITE.phoneHref}><Icon name="phone" />{SITE.phone}</a>
+            <a className="h-btn h-btn-outline h-btn-sm" href={SITE.calendlyUrl} {...external}>Book a Free Consultation</a>
             <a className="h-btn h-btn-primary h-btn-sm" href={SITE.applyUrl} {...external}>Start My Application</a>
           </div>
           <button
@@ -82,7 +82,7 @@ export default function Header() {
         </nav>
         <div className="h-mobile-cta">
           <a className="h-btn h-btn-primary" href={SITE.applyUrl} {...external}>Start My Application</a>
-          <a className="h-btn h-btn-outline" href={SITE.calendlyUrl} {...external}>Book a FREE Assessment Call</a>
+          <a className="h-btn h-btn-outline" href={SITE.calendlyUrl} {...external}>Book a Free Consultation</a>
         </div>
       </div>
     </header>

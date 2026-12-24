@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import LegalPage from "@/components/LegalPage";
+import { SITE } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description: "How Lifetime Home Finance collects, uses, shares, and protects personal information when you visit this site, inquire about a home loan, or apply online.",
-  alternates: { canonical: "/privacy" },
+  alternates: { canonical: `${SITE.url}/privacy` },
 };
 
 export default function PrivacyPage() {

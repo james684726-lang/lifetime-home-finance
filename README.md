@@ -9,7 +9,7 @@ Needs Node.js 20.9 or newer.
     npm install
     npm run dev
 
-Open http://localhost:3000. For a production check: `npm run build`, then `npm start`.
+Open http://localhost:3000. To check the code: `npm run lint` and `npm run typecheck`. For a production check: `npm run build`, then `npm start`.
 
 ## Images and hero video
 
@@ -30,7 +30,7 @@ Do this before the old website is taken down.
 | Phone, email, links, loans, reviews, FAQs | `lib/content.ts` |
 | Loan math and VA funding fees | `lib/mortgage.ts` |
 | Hero, header and red quote button design | `app/hero.css`, `components/Hero.tsx`, `components/Header.tsx` |
-| Links in the top menu | `TOP_NAV` in `lib/content.ts` |
+| Links in the menu | `NAV` in `lib/content.ts` |
 | Calculator screen | `components/Calculator.tsx` |
 | Colours and design | `app/globals.css` |
 | Legal pages | `app/privacy`, `app/terms`, `app/nmls-disclosure` |

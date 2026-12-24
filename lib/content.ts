@@ -16,17 +16,13 @@ export const SITE = {
   "nmlsAccess": "https://www.nmlsconsumeraccess.org/"
 } as const;
 
-// Links in the top menu on computers
-export const TOP_NAV = [
-  { label: "Home Loans", id: "loans" },
-  { label: "Why Salem", id: "why-us" },
-  { label: "About", id: "about" },
-  { label: "Calculator", id: "calculator" },
-  { label: "Reviews", id: "testimonials" },
-  { label: "Contact", id: "contact" },
-];
+// Where the site is hosted now. Vercel fills this in, and it changes by itself
+// when the real domain is connected. Used for the picture shown in shared links.
+export const LIVE_URL = process.env.VERCEL_PROJECT_PRODUCTION_URL
+  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+  : SITE.url;
 
-// Links in the mobile menu
+// Links in the header menu, on computers and phones
 export const NAV = [
   {
     "label": "Home",

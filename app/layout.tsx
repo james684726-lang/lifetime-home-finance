@@ -8,14 +8,14 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollProgress from "@/components/ScrollProgress";
 import QuoteButton from "@/components/QuoteButton";
-import { SITE } from "@/lib/content";
+import { LIVE_URL, SITE } from "@/lib/content";
 
 const title = "Home Loans in Laguna Niguel, CA & All 50 States | Lifetime Home Finance";
 const description =
   "Work directly with Salem Aljawad, NMLS #1844772, from first question to final approval. Purchase, refinance, FHA, VA, jumbo, reverse mortgage and HELOC options.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(SITE.url),
+  metadataBase: new URL(LIVE_URL),
   title: { default: title, template: "%s | Lifetime Home Finance" },
   description,
   openGraph: { type: "website", siteName: SITE.name, title, description, images: ["/images/hero-coastal.png"] },
