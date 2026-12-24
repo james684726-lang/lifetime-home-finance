@@ -10,7 +10,7 @@ export default function LoanPrograms() {
         <SectionHead
           label="Home Loans"
           title="Home Loans for Every Stage of Life"
-          text="Whether you are buying your first home, refinancing, or investing — we have the right loan program for you."
+          text="Whether you are buying your first home, refinancing, or investing — we can help you look for the right loan program."
         />
         <ul className="loans">
           {LOANS.map((loan) => (

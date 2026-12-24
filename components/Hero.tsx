@@ -27,7 +27,6 @@ export default function Hero() {
           <dl className="h-stats">
             <div><dt>Families Helped</dt><dd><CountUp to={500} />+</dd></div>
             <div><dt>Yelp Rating</dt><dd>5.0<span>★</span></dd></div>
-            <div><dt>Pre-Approval</dt><dd>24<span>hr</span></dd></div>
             <div><dt>States Licensed</dt><dd>50</dd></div>
           </dl>
         </div>

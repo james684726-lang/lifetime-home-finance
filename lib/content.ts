@@ -126,7 +126,7 @@ export const LOANS: Loan[] = [
     "icon": "reverse",
     "name": "Reverse Mortgage",
     "slug": "loan-reverse-mortgage",
-    "text": "Homeowners 62 and older can convert home equity into tax-free cash — with no monthly mortgage payments while you live in your home.",
+    "text": "Homeowners 62 and older can convert home equity into tax-free cash — with no monthly mortgage payments while you live in your home. You must still pay property taxes, homeowners insurance and maintenance, and live in the home as your main residence, or the loan can become due.",
     "features": [
       "Age 62+",
       "No Monthly Payment",
@@ -193,7 +193,7 @@ export const STEPS = [
   },
   {
     "number": "03",
-    "title": "Get Approved and Move Forward",
+    "title": "Complete Your Application and Move Forward",
     "text": "Once you choose your loan, Salem handles the details and keeps you updated until you close."
   }
 ];
@@ -264,11 +264,11 @@ export const REVIEWS = [
 export const FAQS = [
   {
     "question": "What credit score do I need to buy a home?",
-    "answer": "Many loan programs work with credit scores as low as 580 (FHA), and conventional financing often starts around 620. VA loans can work with even lower scores. Higher scores earn better rates, but imperfect credit does not disqualify you. Salem reviews your full profile, not just one number."
+    "answer": "Many loan programs work with credit scores as low as 580 (FHA), and conventional financing often starts around 620. VA loans can work with even lower scores. Higher scores earn better rates, but imperfect credit does not automatically disqualify you. Salem reviews your full profile, not just one number."
   },
   {
     "question": "I am self-employed. Can I qualify?",
-    "answer": "Yes. Self-employed borrowers are approved with two years of tax returns (or bank statements for non-QM and DSCR programs). Investment-property entrepreneurs can also use rental income and DSCR options, which qualify based on property cash flow rather than personal W-2 income."
+    "answer": "Yes, if you meet the program requirements. Self-employed borrowers can qualify with two years of tax returns (or bank statements for non-QM and DSCR programs). Investment-property entrepreneurs can also use rental income and DSCR options, which qualify based on property cash flow rather than personal W-2 income."
   },
   {
     "question": "How much down payment do I need?",
@@ -276,11 +276,11 @@ export const FAQS = [
   },
   {
     "question": "How long does approval take?",
-    "answer": "Pre-approval takes minutes online. Closing timelines average 30 to 45 days, and Salem keeps you informed at every milestone. Reviews consistently mention how quickly approvals and closings happened, in some cases within just a few weeks."
+    "answer": "You can start your pre-approval online. Closing timelines average 30 to 45 days, and Salem keeps you informed at every milestone. Reviews consistently mention how quickly approvals and closings happened, in some cases within just a few weeks."
   },
   {
     "question": "I already have a mortgage. Can I refinance?",
-    "answer": "Yes. Refinance options include rate-and-term, cash-out, and streamline programs. FHA and VA streamline refis often require no appraisal and little documentation. Salem will compare your current payment against a new one and tell you honestly whether it is worth it."
+    "answer": "Yes, if you qualify. Refinance options include rate-and-term, cash-out, and streamline programs. FHA and VA streamline refis often require no appraisal and little documentation. Salem will compare your current payment against a new one and tell you honestly whether it is worth it."
   },
   {
     "question": "Do you work with borrowers outside California?",
