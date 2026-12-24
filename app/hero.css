@@ -101,7 +101,7 @@
   .h-actions { display: flex; align-items: center; gap: 8px; }
   .h-toggle, .h-mobile { display: none; }
 }
-@media (max-width: 767px) { .h-hero { min-height: auto; padding: 110px 0 64px; } }
+@media (max-width: 767px) { .h-hero { min-height: auto; padding: 132px 0 64px; } }
 @media (max-width: 639px) {
   .h-hero::before { background: linear-gradient(180deg, color-mix(in srgb, var(--h-dark) 20%, transparent) 0%, color-mix(in srgb, var(--h-dark) 45%, transparent) 55%, color-mix(in srgb, var(--h-dark) 78%, transparent) 100%); }
   .h-stats { gap: 28px; }
