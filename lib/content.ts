@@ -1,0 +1,293 @@
+// All website text and links live here. Edit this file to change content.
+import type { IconName } from "@/components/Icon";
+
+export const SITE = {
+  "name": "Lifetime Home Finance",
+  "url": "https://lifetimehomefinance.com",
+  "phone": "949-777-5444",
+  "phoneHref": "tel:+19497775444",
+  "email": "salem.laguna@gmail.com",
+  "emailHref": "mailto:salem.laguna@gmail.com",
+  "nmls": "1844772",
+  "applyUrl": "https://lifetime-home-finance-salem-aljawad.mymortgageapp.com/signup",
+  "calendlyUrl": "https://calendly.com/zeenagroup-usa/30min",
+  "linkedin": "https://www.linkedin.com/in/salem-aljawad-3858229",
+  "facebook": "https://www.facebook.com/salem.laguna.90",
+  "nmlsAccess": "https://www.nmlsconsumeraccess.org/"
+} as const;
+
+// Links in the top menu on computers
+export const TOP_NAV = [
+  { label: "Home Loans", id: "loans" },
+  { label: "Why Salem", id: "why-us" },
+  { label: "About", id: "about" },
+  { label: "Calculator", id: "calculator" },
+  { label: "Reviews", id: "testimonials" },
+  { label: "Contact", id: "contact" },
+];
+
+// Links in the mobile menu
+export const NAV = [
+  {
+    "label": "Home",
+    "id": "top"
+  },
+  {
+    "label": "Home Loans",
+    "id": "loans"
+  },
+  {
+    "label": "Why Salem",
+    "id": "why-us"
+  },
+  {
+    "label": "About",
+    "id": "about"
+  },
+  {
+    "label": "Calculator",
+    "id": "calculator"
+  },
+  {
+    "label": "Reviews",
+    "id": "testimonials"
+  },
+  {
+    "label": "Contact",
+    "id": "contact"
+  }
+];
+
+export type Loan = { icon: IconName; name: string; slug: string; text: string; features: string[] };
+export const LOANS: Loan[] = [
+  {
+    "icon": "home",
+    "name": "Purchase Loans",
+    "slug": "loan-purchase-loans",
+    "text": "Ready to buy your first home or upgrade? We offer flexible purchase loan options with competitive rates tailored to your financial goals.",
+    "features": [
+      "First-Time Buyer",
+      "Move-Up Buyer",
+      "Investment Property"
+    ]
+  },
+  {
+    "icon": "refi",
+    "name": "Refinance",
+    "slug": "loan-refinance",
+    "text": "Lower your monthly payment, reduce your interest rate, or shorten your loan term. Our refinance options put more money back in your pocket.",
+    "features": [
+      "Rate & Term",
+      "Cash-Out",
+      "Streamline Refi"
+    ]
+  },
+  {
+    "icon": "bank",
+    "name": "FHA Loans",
+    "slug": "loan-fha-loans",
+    "text": "Government-backed loans with low down payment requirements — ideal for first-time buyers or those rebuilding their credit.",
+    "features": [
+      "3.5% Down",
+      "Flexible Credit",
+      "Low Rates"
+    ]
+  },
+  {
+    "icon": "medal",
+    "name": "VA Loans",
+    "slug": "loan-va-loans",
+    "text": "Exclusive benefits for veterans and active-duty service members — zero down payment, no PMI, and competitive rates.",
+    "features": [
+      "0% Down",
+      "No PMI",
+      "Veteran Exclusive"
+    ]
+  },
+  {
+    "icon": "estate",
+    "name": "Jumbo Loans",
+    "slug": "loan-jumbo-loans",
+    "text": "Financing for high-value properties that exceed conventional loan limits. Bespoke solutions for luxury and high-end real estate.",
+    "features": [
+      "High-Value Homes",
+      "Flexible Terms",
+      "Custom Solutions"
+    ]
+  },
+  {
+    "icon": "cash",
+    "name": "Cash-Out Refinance",
+    "slug": "loan-cash-out-refinance",
+    "text": "Tap into your home equity to fund renovations, consolidate debt, or reach your financial goals with a cash-out refinance.",
+    "features": [
+      "Home Equity",
+      "Debt Consolidation",
+      "Renovations"
+    ]
+  },
+  {
+    "icon": "reverse",
+    "name": "Reverse Mortgage",
+    "slug": "loan-reverse-mortgage",
+    "text": "Homeowners 62 and older can convert home equity into tax-free cash — with no monthly mortgage payments while you live in your home.",
+    "features": [
+      "Age 62+",
+      "No Monthly Payment",
+      "Tap Equity"
+    ]
+  },
+  {
+    "icon": "chart",
+    "name": "Investment Properties",
+    "slug": "loan-investment-properties",
+    "text": "Grow your portfolio with financing built for rentals and investment real estate, including DSCR and non-QM options for entrepreneurs.",
+    "features": [
+      "Rental Income",
+      "DSCR Loans",
+      "Portfolio Growth"
+    ]
+  },
+  {
+    "icon": "line",
+    "name": "HELOC",
+    "slug": "loan-heloc",
+    "text": "A Home Equity Line of Credit gives you revolving access to your home equity. Borrow what you need, when you need it, and pay interest only on the amount you draw.",
+    "features": [
+      "Home Equity",
+      "Revolving Credit",
+      "Flexible Draws"
+    ]
+  }
+];
+
+export const WHY: { icon: IconName; title: string; text: string }[] = [
+  {
+    "icon": "clock",
+    "title": "Fast Pre-Approvals",
+    "text": "Get a pre-approval decision quickly so you can move with confidence in any market."
+  },
+  {
+    "icon": "person",
+    "title": "Dedicated Loan Officer",
+    "text": "Work directly with Salem — one person who knows your file and is always available to answer your calls."
+  },
+  {
+    "icon": "percent",
+    "title": "Competitive Rates",
+    "text": "Salem shops multiple lenders to find the most competitive rate and terms for your specific situation."
+  },
+  {
+    "icon": "doc",
+    "title": "Transparent Process",
+    "text": "No hidden fees, no surprises. Every number is explained so you always know exactly where you stand."
+  }
+];
+
+export const STEPS = [
+  {
+    "number": "01",
+    "title": "Apply or Book a Call",
+    "text": "Start your application online or schedule a free call with Salem to talk through your situation."
+  },
+  {
+    "number": "02",
+    "title": "Review Your Loan Options with Salem",
+    "text": "Salem walks you through every loan option, rate, and term — no pressure, just clear information."
+  },
+  {
+    "number": "03",
+    "title": "Get Approved and Move Forward",
+    "text": "Once you choose your loan, Salem handles the details and keeps you updated until you close."
+  }
+];
+
+export const SPECIALTIES = [
+  "Purchase Loans",
+  "Refinance",
+  "VA Loans",
+  "FHA Loans",
+  "Conventional",
+  "Jumbo",
+  "Non-QM",
+  "Reverse Mortgage"
+];
+
+export const REVIEWS = [
+  {
+    "name": "Noreen W.",
+    "place": "Sacramento, CA",
+    "loan": "Refinance",
+    "highlight": "Salem saved me $400 a month.",
+    "text": "Honest, responsive, and clear throughout the refinance process. I felt Salem was dedicated to my best interest — he's someone you can trust."
+  },
+  {
+    "name": "Mark J.",
+    "place": "Aliso Viejo, CA",
+    "loan": "Refinance",
+    "highlight": "The process was smooth and easy.",
+    "text": "He was upfront about my options and got me approved and closed within just a few weeks — after another lender had already backed out."
+  },
+  {
+    "name": "Patricia C.",
+    "place": "Fontana, CA",
+    "loan": "Refinance",
+    "highlight": "He was with us every step of the way.",
+    "text": "Salem does what he says he can do. The result was actually BETTER than he said, saving us $500 a month. Patient with every question, big or small."
+  },
+  {
+    "name": "Bill M.",
+    "place": "Whittier, CA",
+    "loan": "Refinance",
+    "highlight": "Now saving $500/month with one payment.",
+    "text": "Salem suggested combining our mortgage, HELOC, and car loan into one. His professionalism and honesty throughout the process was impressive."
+  },
+  {
+    "name": "Melinda A.",
+    "place": "Whittier, CA",
+    "loan": "Refinance",
+    "highlight": "Intelligent, fast, and found the best rate.",
+    "text": "The refinance was done with clarity and great timing. We secured a great new loan that will save us several hundred dollars a month."
+  },
+  {
+    "name": "Cathy M.",
+    "place": "Los Angeles, CA",
+    "loan": "Purchase Loan",
+    "highlight": "Quick, efficient, and always kept me informed.",
+    "text": "Salem guided me through an issue that came up and kept things on track. I would highly recommend him for loan services."
+  },
+  {
+    "name": "Chris B.",
+    "place": "Lancaster, CA",
+    "loan": "Refinance",
+    "highlight": "Always available and very patient.",
+    "text": "After refinancing with other lenders in the past, Salem made a great impression on us. He answered every question throughout the process."
+  }
+];
+
+export const FAQS = [
+  {
+    "question": "What credit score do I need to buy a home?",
+    "answer": "Many loan programs work with credit scores as low as 580 (FHA), and conventional financing often starts around 620. VA loans can work with even lower scores. Higher scores earn better rates, but imperfect credit does not disqualify you. Salem reviews your full profile, not just one number."
+  },
+  {
+    "question": "I am self-employed. Can I qualify?",
+    "answer": "Yes. Self-employed borrowers are approved with two years of tax returns (or bank statements for non-QM and DSCR programs). Investment-property entrepreneurs can also use rental income and DSCR options, which qualify based on property cash flow rather than personal W-2 income."
+  },
+  {
+    "question": "How much down payment do I need?",
+    "answer": "VA loans require zero down, FHA loans start at 3.5%, and conventional financing is available from 3% for qualified buyers. Many first-time programs also offer down payment assistance. Checking your rate has no credit impact, so it is free to see what you qualify for."
+  },
+  {
+    "question": "How long does approval take?",
+    "answer": "Pre-approval takes minutes online. Closing timelines average 30 to 45 days, and Salem keeps you informed at every milestone. Reviews consistently mention how quickly approvals and closings happened, in some cases within just a few weeks."
+  },
+  {
+    "question": "I already have a mortgage. Can I refinance?",
+    "answer": "Yes. Refinance options include rate-and-term, cash-out, and streamline programs. FHA and VA streamline refis often require no appraisal and little documentation. Salem will compare your current payment against a new one and tell you honestly whether it is worth it."
+  },
+  {
+    "question": "Do you work with borrowers outside California?",
+    "answer": "Yes. Lifetime Home Finance is licensed in all 50 states, so you can apply from anywhere. Salem regularly helps borrowers across the country, with the same process and the same direct line to your loan officer."
+  }
+];
