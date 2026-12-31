@@ -41,6 +41,7 @@ export default function Footer() {
             <ul>
               {COMPANY.map((c) => <li key={c.id}><Link href={`/#${c.id}`}>{c.label}</Link></li>)}
               <li><a href={SITE.applyUrl} {...external}>Apply Now</a></li>
+              <li><a href={SITE.feeds} {...external}>Feeds</a></li>
             </ul>
           </nav>
           <nav aria-label="Legal">
@@ -58,12 +59,15 @@ export default function Footer() {
           </nav>
         </div>
         <div className="foot-legal">
-          <p>
-            Lifetime Home Finance is a licensed mortgage lender. Equal Housing Opportunity. Rates and terms subject to
-            change without notice. Not a commitment to lend. All loans subject to approval.
-          </p>
-          <p>Licensed in all 50 states, subject to applicable state and program restrictions.</p>
-          <p>© 2026 Lifetime Home Finance. All rights reserved.</p>
+          <Image className="foot-eho" src="/images/equal-housing-opportunity.png" alt="Equal Housing Opportunity" width={283} height={302} sizes="88px" />
+          <div>
+            <p>
+              Lifetime Home Finance is a licensed mortgage lender. Equal Housing Opportunity. Rates and terms subject to
+              change without notice. Not a commitment to lend. All loans subject to approval.
+            </p>
+            <p>{SITE.licensed}, subject to applicable state and program restrictions.</p>
+            <p>© 2026 Lifetime Home Finance. All rights reserved.</p>
+          </div>
         </div>
       </div>
     </footer>

@@ -9,10 +9,12 @@ export const SITE = {
   "email": "salem.laguna@gmail.com",
   "emailHref": "mailto:salem.laguna@gmail.com",
   "nmls": "1844772",
+  "licensed": "Licensed in all 50 States (Certain Loans)",
   "applyUrl": "https://lifetime-home-finance-salem-aljawad.mymortgageapp.com/signup",
   "calendlyUrl": "https://calendly.com/zeenagroup-usa/30min",
   "linkedin": "https://www.linkedin.com/in/salem-aljawad-3858229",
   "facebook": "https://www.facebook.com/salem.laguna.90",
+  "feeds": "https://feeds.lifetimehomefinance.com/",
   "nmlsAccess": "https://www.nmlsconsumeraccess.org/"
 } as const;
 
@@ -198,15 +200,112 @@ export const STEPS = [
   }
 ];
 
-export const SPECIALTIES = [
-  "Purchase Loans",
-  "Refinance",
-  "VA Loans",
-  "FHA Loans",
-  "Conventional",
-  "Jumbo",
-  "Non-QM",
-  "Reverse Mortgage"
+// Shown in the About section. The ones with an href are links to their own page.
+export const SPECIALTIES: { name: string; href?: string }[] = [
+  { "name": "Purchase Loans" },
+  { "name": "Refinance" },
+  { "name": "VA Loans" },
+  { "name": "FHA Loans" },
+  { "name": "Conventional" },
+  { "name": "Jumbo" },
+  { "name": "Non-QM" },
+  { "name": "Reverse Mortgage" },
+  { "name": "Fix & Flip", "href": "/loans/fix-and-flip" },
+  { "name": "Investment Properties", "href": "/loans/investment-properties" }
+];
+
+// Loan specialty pages. Each one is shown at /loans/<slug>
+export type LoanPageContent = {
+  slug: string;
+  name: string;
+  title: string;
+  description: string;
+  intro: string;
+  features: string[];
+  cards: { icon: IconName; title: string; text: string }[];
+  prepare: { title: string; text: string; items: string[] };
+};
+export const LOAN_PAGES: LoanPageContent[] = [
+  {
+    "slug": "fix-and-flip",
+    "name": "Fix & Flip",
+    "title": "Fix & Flip Loans for Real Estate Investors",
+    "description": "Short-term financing to buy and renovate an investment property. Work directly with Salem Aljawad, NMLS #1844772, to compare fix and flip loan options.",
+    "intro": "Short-term financing to help you buy a property, renovate it, and then sell or refinance. Salem looks at your project, your budget, and your exit plan with you before you apply.",
+    "features": [
+      "Purchase & Renovation",
+      "Short-Term Financing",
+      "Sell or Refinance"
+    ],
+    "cards": [
+      {
+        "icon": "home",
+        "title": "Buy the Property",
+        "text": "Financing for the purchase of a property you plan to improve, matched to your deal and your timeline."
+      },
+      {
+        "icon": "wrench",
+        "title": "Fund the Renovation",
+        "text": "Ask about options that can include renovation costs, so your repair budget is part of the plan from day one."
+      },
+      {
+        "icon": "chart",
+        "title": "Plan Your Exit",
+        "text": "Sell after the work is done, or refinance and keep the property as a rental. Salem helps you think through both."
+      }
+    ],
+    "prepare": {
+      "title": "What to Have Ready",
+      "text": "Requirements vary by lender, program, and property. These are common items to gather before your call:",
+      "items": [
+        "Purchase contract or property details",
+        "Renovation budget and timeline",
+        "Estimated value after repairs",
+        "Your exit plan: sell or refinance",
+        "Income or asset information"
+      ]
+    }
+  },
+  {
+    "slug": "investment-properties",
+    "name": "Investment Properties",
+    "title": "Investment Property Loans",
+    "description": "Financing for rentals and investment real estate, including DSCR and non-QM options. Work directly with Salem Aljawad, NMLS #1844772.",
+    "intro": "Grow your portfolio with financing built for rentals and investment real estate, including DSCR and non-QM options for entrepreneurs.",
+    "features": [
+      "Rental Income",
+      "DSCR Loans",
+      "Portfolio Growth"
+    ],
+    "cards": [
+      {
+        "icon": "estate",
+        "title": "Buy a Rental Property",
+        "text": "Purchase financing for your first rental or the next property in your portfolio, compared across multiple lenders."
+      },
+      {
+        "icon": "chart",
+        "title": "Qualify with Cash Flow",
+        "text": "DSCR options look at the income the property produces rather than personal W-2 income."
+      },
+      {
+        "icon": "refi",
+        "title": "Refinance What You Own",
+        "text": "Review rate-and-term or cash-out options on a property you already own, and see whether the numbers make sense."
+      }
+    ],
+    "prepare": {
+      "title": "What to Have Ready",
+      "text": "Requirements vary by lender, program, and property. These are common items to gather before your call:",
+      "items": [
+        "Property details or purchase contract",
+        "Current leases or expected rent",
+        "Tax returns or bank statements",
+        "Your planned down payment and reserves",
+        "A list of properties you already own"
+      ]
+    }
+  }
 ];
 
 export const REVIEWS = [
@@ -284,6 +383,6 @@ export const FAQS = [
   },
   {
     "question": "Do you work with borrowers outside California?",
-    "answer": "Yes. Lifetime Home Finance is licensed in all 50 states, so you can apply from anywhere. Salem regularly helps borrowers across the country, with the same process and the same direct line to your loan officer."
+    "answer": "Yes. Lifetime Home Finance is licensed in all 50 States (Certain Loans), so you can apply from anywhere. Salem regularly helps borrowers across the country, with the same process and the same direct line to your loan officer."
   }
 ];

@@ -15,7 +15,7 @@ export default function Contact() {
             <div><dt><span><Icon name="mail" /></span>Email</dt><dd><a href={SITE.emailHref}>{SITE.email}</a></dd></div>
             <div>
               <dt><span><Icon name="pin" /></span>Service Area</dt>
-              <dd>Licensed in All 50 States<small>Loan programs and eligibility vary by state.</small></dd>
+              <dd>{SITE.licensed}<small>Loan programs and eligibility vary by state.</small></dd>
             </div>
           </dl>
           <div className="btns">

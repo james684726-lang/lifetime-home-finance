@@ -14,7 +14,7 @@ export default function Hero() {
       <div className="h-hero-lines" aria-hidden="true" />
       <div className="h-container">
         <div className="h-hero-content">
-          <p className="h-label">Laguna Niguel, CA · Licensed in All 50 States</p>
+          <a className="h-label" href={SITE.phoneHref}>Call to Ask About Our Special Offer</a>
           <h1>A modern mortgage experience with old-school <span>personal service</span>.</h1>
           <p className="h-sub">
             Work directly with Salem from your first question to final approval. No call centers. No handoffs. Just clear
