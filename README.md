@@ -28,9 +28,11 @@ Do this before the old website is taken down.
 | To change | Open |
 |---|---|
 | Phone, email, links, loans, reviews, FAQs | `lib/content.ts` |
+| "Licensed in all 50 States" wording | `licensed` in `lib/content.ts` |
 | Loan math and VA funding fees | `lib/mortgage.ts` |
 | Hero, header and red quote button design | `app/hero.css`, `components/Hero.tsx`, `components/Header.tsx` |
 | Links in the menu | `NAV` in `lib/content.ts` |
+| Loan specialty pages (Fix & Flip, Investment Properties) | `LOAN_PAGES` in `lib/content.ts`, `components/LoanPage.tsx` |
 | Calculator screen | `components/Calculator.tsx` |
 | Colours and design | `app/globals.css` |
 | Legal pages | `app/privacy`, `app/terms`, `app/nmls-disclosure` |

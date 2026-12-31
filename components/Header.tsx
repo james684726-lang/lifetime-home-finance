@@ -44,7 +44,7 @@ export default function Header() {
     <header className={clear ? "h-header is-clear" : "h-header"}>
       <div className="h-topbar">
         <div className="h-container h-topbar-inner">
-          <span className="h-license"><Icon name="shield" />NMLS #{SITE.nmls} · Licensed in all 50 states</span>
+          <span className="h-license"><Icon name="shield" />NMLS #{SITE.nmls} · {SITE.licensed}</span>
           <div className="h-topbar-right">
             <a href={SITE.phoneHref}><Icon name="phone" />{SITE.phone}</a>
             <a href={SITE.emailHref}><Icon name="mail" />{SITE.email}</a>
@@ -54,7 +54,7 @@ export default function Header() {
       <div className="h-container">
         <div className="h-bar">
           <Link className="h-logo" href="/#top" aria-label="Lifetime Home Finance home">
-            <Image src="/images/logo.png" alt="" width={500} height={500} sizes="96px" loading="eager" />
+            <Image src="/images/logo.png" alt="" width={500} height={500} sizes="88px" loading="eager" />
           </Link>
           <nav className="h-nav" aria-label="Main">
             {NAV.map((n) => <Link key={n.id} href={`/#${n.id}`}>{n.label}</Link>)}

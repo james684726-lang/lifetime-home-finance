@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { BookButton } from "@/components/Buttons";
 import { SITE, SPECIALTIES } from "@/lib/content";
 
@@ -14,7 +15,7 @@ export default function About() {
     <section className="sec" id="about">
       <div className="wrap about">
         <div className="photo">
-          <Image src="/images/salem-portrait.jpg" alt="Salem Aljawad, Senior Loan Officer and Founder of Lifetime Home Finance" width={512} height={512} sizes="(max-width: 1023px) 90vw, 500px" />
+          <Image src="/images/salem-portrait.jpg" alt="Salem Aljawad, Senior Loan Officer and Founder of Lifetime Home Finance" width={512} height={512} sizes="(max-width: 479px) 80vw, 400px" />
           <div className="badge"><b>5.0★</b><span>Yelp Rating<br />500+ Families Helped</span></div>
         </div>
         <div className="about-text">
@@ -34,7 +35,11 @@ export default function About() {
           </p>
           <ul className="ticks">{CREDENTIALS.map((c) => <li key={c}>{c}</li>)}</ul>
           <h3>Loan Specialties</h3>
-          <ul className="pills">{SPECIALTIES.map((s) => <li key={s}>{s}</li>)}</ul>
+          <ul className="pills">
+            {SPECIALTIES.map((s) => (
+              <li key={s.name}>{s.href ? <Link href={s.href}>{s.name}</Link> : <span>{s.name}</span>}</li>
+            ))}
+          </ul>
           <div className="btns">
             <BookButton style="gold">Book a FREE Assessment Call</BookButton>
             <a className="btn btn-line" href={SITE.linkedin} target="_blank" rel="noopener noreferrer">View LinkedIn Profile</a>
